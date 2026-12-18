@@ -1,0 +1,52 @@
+
+name: finance_tracker
+description: "MONEY MATE - Personal finance, budgets and savings goals"
+publish_to: 'none'
+
+version: 1.1.0+3
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  supabase_flutter: ^2.18.4
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - photo/logo.png
+
+# Generate MONEY MATE app icons
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "photo/app_icon.png"
+
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "photo/app_icon.png"
+
+  remove_alpha_ios: true
+
+  web:
+    generate: true
+    image_path: "photo/app_icon.png"
+    background_color: "#FFFFFF"
+    theme_color: "#FFFFFF"
+
+  windows:
+    generate: true
+    image_path: "photo/app_icon.png"
+    icon_size: 256
